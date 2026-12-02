@@ -1,4 +1,5 @@
 ; simple_tcp_server.asm
+; i gave up on debuging it no idea why it doesnt start the server
 global _start
 section .data
     port dw 8080
